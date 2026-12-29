@@ -23,8 +23,6 @@ import re
 
 warnings.filterwarnings("ignore")
 
-# test comment
-
 def pilih_file():
     # Buka file dialog
     file_path = filedialog.askopenfilename(
@@ -129,7 +127,7 @@ def main():
     print("Berhasil simpan file GCELL.shp")
 
     # buat file gsite
-    kolom_diperlukan_gsite = ['site_id', 'tech', 'lat', 'long', 'tp', 'nop', 'kabupaten']
+    kolom_diperlukan_gsite = ['site_id', 'tech', 'lat', 'long', 'tp', 'nop', 'kabupaten']   # ubah sesuai yang dibutuhkan
     df_gsite = gcell_gpd.drop(columns="geometry")
     try:
         kolom_tersedia = [col for col in kolom_diperlukan_gsite if col in df_gsite.columns]
